@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Test 2</title>
+
+<style>
+body { font-family: Arial; background:#eee; padding:20px; }
+.container { background:white; padding:20px; border-radius:10px; width:600px; margin:auto; }
+button { margin-top:10px; padding:10px; }
+#rezultat { margin-top:15px; font-weight:bold; }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<h2>Test 2 - Antonyms</h2>
+
+<form id="testForm">
+
+<p>1. He was an HONEST man.</p>
+<label><input type="radio" name="q1" value="A"> liar</label><br>
+<label><input type="radio" name="q1" value="B"> good</label><br>
+<label><input type="radio" name="q1" value="C"> bad</label><br>
+<label><input type="radio" name="q1" value="D"> truthful</label><br>
+<label><input type="radio" name="q1" value="E"> wonderful</label><br>
+
+<p>2. The climate of Great Britain is MILD.</p>
+<label><input type="radio" name="q2" value="A"> difficult</label><br>
+<label><input type="radio" name="q2" value="B"> strong</label><br>
+<label><input type="radio" name="q2" value="C"> severe</label><br>
+<label><input type="radio" name="q2" value="D"> bad</label><br>
+<label><input type="radio" name="q2" value="E"> good</label><br>
+
+<p>3. She was afraid to walk FARTHER as she knew her life was in danger.</p>
+<label><input type="radio" name="q3" value="A"> mother</label><br>
+<label><input type="radio" name="q3" value="B"> out near</label><br>
+<label><input type="radio" name="q3" value="C"> near</label><br>
+<label><input type="radio" name="q3" value="D"> nearer</label><br>
+<label><input type="radio" name="q3" value="E"> away</label><br>
+
+<p>4. If you know one FOREIGN language it will be easier for you to learn the second one.</p>
+<label><input type="radio" name="q4" value="A"> local</label><br>
+<label><input type="radio" name="q4" value="B"> modern</label><br>
+<label><input type="radio" name="q4" value="C"> popular</label><br>
+<label><input type="radio" name="q4" value="D"> old</label><br>
+<label><input type="radio" name="q4" value="E"> native</label><br>
+
+<p>5. Tom’s father was a CRUEL man.</p>
+<label><input type="radio" name="q5" value="A"> honest</label><br>
+<label><input type="radio" name="q5" value="B"> kind</label><br>
+<label><input type="radio" name="q5" value="C"> funny</label><br>
+<label><input type="radio" name="q5" value="D"> serious</label><br>
+<label><input type="radio" name="q5" value="E"> light</label><br>
+
+<p>6. It seemed to her that he was very DECENT.</p>
+<label><input type="radio" name="q6" value="A"> dishonest</label><br>
+<label><input type="radio" name="q6" value="B"> be tired of</label><br>
+<label><input type="radio" name="q6" value="C"> fat</label><br>
+<label><input type="radio" name="q6" value="D"> handsome</label><br>
+<label><input type="radio" name="q6" value="E"> unhealthy</label><br>
+
+<p>7. I opened the door and saw a DECEASED man.</p>
+<label><input type="radio" name="q7" value="A"> weak</label><br>
+<label><input type="radio" name="q7" value="B"> sick</label><br>
+<label><input type="radio" name="q7" value="C"> invisible</label><br>
+<label><input type="radio" name="q7" value="D"> new born</label><br>
+<label><input type="radio" name="q7" value="E"> old</label><br>
+
+<p>8. Tom is very LAZY. He doesn’t like to do anything.</p>
+<label><input type="radio" name="q8" value="A"> modest</label><br>
+<label><input type="radio" name="q8" value="B"> modern</label><br>
+<label><input type="radio" name="q8" value="C"> clever</label><br>
+<label><input type="radio" name="q8" value="D"> energetic</label><br>
+<label><input type="radio" name="q8" value="E"> nervous</label><br>
+
+<p>9. My sister is very SERIOUS.</p>
+<label><input type="radio" name="q9" value="A"> energetic</label><br>
+<label><input type="radio" name="q9" value="B"> polite</label><br>
+<label><input type="radio" name="q9" value="C"> kind</label><br>
+<label><input type="radio" name="q9" value="D"> intelligent</label><br>
+<label><input type="radio" name="q9" value="E"> light-minded</label><br>
+
+<p>10. Mr. Brown decided TO PROTECT that young man.</p>
+<label><input type="radio" name="q10" value="A"> to help</label><br>
+<label><input type="radio" name="q10" value="B"> to accuse</label><br>
+<label><input type="radio" name="q10" value="C"> to care</label><br>
+<label><input type="radio" name="q10" value="D"> to shout</label><br>
+<label><input type="radio" name="q10" value="E"> to criticize</label><br>
+
+<br>
+
+<button type="button" onclick="verifica()">Afișează rezultatele</button>
+<button type="button" onclick="sterge()">Șterge</button>
+<a href="index.html">Pagina principală</a>
+
+</form>
+
+<div id="rezultat"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

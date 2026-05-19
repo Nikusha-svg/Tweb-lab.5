@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cazare în Călărași - Ghid Turistic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="main-nav">
+    <ul>
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="istorie.html">Istorie</a></li>
+        <li><a href="atractii.html">Atracții</a></li>
+        <li><a href="hoteluri.html" class="active">Hoteluri</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="Proiect.html">Test Quiz</a></li>
+    </ul>
+</nav>
+
+<div class="main-container">
+    <div class="content-block" style="text-align: center;">
+        <h2>Unde te poți caza?</h2>
+        <p>Alege dintr-o selecție de locații primitoare, de la hoteluri centrale la pensiuni liniștite în inima naturii.</p>
+    </div>
+
+    <div class="grid-layout">
+        <div class="card hotel-card">
+            <div class="card-badge">Central</div>
+            <img src="imagini/hotel1.jpg" alt="Hotel Central Călărași">
+            <div class="card-body">
+                <h3>Hotel Central</h3>
+                <p>Situat chiar în inima orașului, oferă acces rapid la toate instituțiile și punctele de interes.</p>
+                <ul class="facilities">
+                    <li>✅ WiFi Gratuit</li>
+                    <li>✅ Restaurant propriu</li>
+                    <li>✅ Parcare privată</li>
+                </ul>
+                <button class="btn-primary" onclick="rezerva('Hotel Central')">Verifică Disponibilitate</button>
+            </div>
+        </div>
+
+        <div class="card hotel-card">
+            <div class="card-badge">Eco-Friendly</div>
+            <img src="imagini/hotel2.jpg" alt="Pensiunea Verde">
+            <div class="card-body">
+                <h3>Pensiunea Verde</h3>
+                <p>O locație liniștită, ideală pentru cei care vor să se relaxeze și să savureze micul dejun în natură.</p>
+                <ul class="facilities">
+                    <li>✅ Grădină interioară</li>
+                    <li>✅ Produse locale</li>
+                    <li>✅ Zonă de grătar</li>
+                </ul>
+                <button class="btn-primary" onclick="rezerva('Pensiunea Verde')">Verifică Disponibilitate</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Ghid Turistic Călărași. Planifică-ți călătoria cu noi!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
